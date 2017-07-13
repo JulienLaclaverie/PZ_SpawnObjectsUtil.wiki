@@ -26,6 +26,8 @@ Once inside the mod folder, you should see a **Tiles** folder. Open it, and then
 
 Now, you should be able to use the placeholders via the tilset list. I usually place those on the **Furniture layer** but it should work on other layers too.
 
+![](http://i.imgur.com/qsfKsvt.png)
+
 Once your map is finished and you are ready to publish it to the workshop **make sure to add this mod to the dependencies of your mod**. So that it will be prompted to the players to install it with your map.
 
 ### Great, but before I install it, can you showcase some features ?
