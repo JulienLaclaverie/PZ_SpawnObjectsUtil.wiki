@@ -87,7 +87,7 @@ First, you need to implement the method `MyPlaceholder.replace(square, tileObjec
 This method need to return a Boolean (`true` or `false`) to indicate if the method has worked.
 If the method return `true` the program will automatically delete the tile placeholder else it does nothing.
 
-> Be careful of the optimisation of this method because it will be called a large number of times and may produce lag.
+> Be careful of the optimisation of this method because it will be called a large number of times and may produce lag. To avoid bad performances, you should not log messages inside the console (do not forget to remove them after use if you do). Also, make sure tile you are currently checking matches your placeholder name unsing the `startString` method before doing anything complex.
 
 The second step is to register your placeholder in the system with the method `SpawnFromPlaceholder.Add(placeholderInfoObj)`.
 The parameter expect two important properties :
