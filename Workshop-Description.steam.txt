@@ -1,4 +1,42 @@
-[h1]Spawn Map-Objects Utility - Enhance your maps[/h1][h1]What is this mod ?[/h1]While I was working with the map editor, I got frustrated some items could not be placed using it. For instance, barricades and campfires. So we decided with a friend to solve this problem... Once done we decided to make this mod and make it as generic as possible ! This should allow any mapper to use our object-spawning system to make better maps and any modder to upgrade it with ease.[h1]I&#39;m a player, what do I need to know or do ?[/h1]Nothing. This mod should be a dependency mod for any map that uses the Spawn Map-Objects Utility. One you have this mod installed, it should work without needing you to do anything.[h1]I&#39;m a mapper, what is this mod doing precisely and how does it works ?[/h1][h1]Tell me more about it ![/h1]This mod will allow you to place items &amp; events within the map editor like campfire, tents, wall frames, zombies... Those placeholders will be converted into their working version inside the map once loaded. This means you will be able to place pick-up-able tents, light-able campfires, thumpables wooden and metal structures, break windows, spawn zombies at precise places and even more ![h1]Interesting... So how do I use it ?[/h1]The installation is very simple, once you have subscribed and download this mod, locate it&#39;s installation folder : [code]\Steam_Installation_Folder\steamapps\workshop\content\108600\974718243\mods\SpawnMapObjectsUtil[/code] Once inside the mod folder, you should see a [b]Tiles[/b] folder. Open it, and then open the [b]2x[/b] folder. You should see all the [i]placeholders[/i] images you will need.[b]Copy all these .png files to the 2x folder of your Tilezed.[/b]Now, you should be able to use the placeholders via the tilset list. I usually place those on the [b]Furniture layer[/b] but it should work on other layers too.<img src="http://i.imgur.com/qsfKsvt.png" alt="">If you want to test the features, check out the building we are using for internal testing : [url=https://rbfi.io/dl.php?key=/0Sol/testmap.tbx]https://rbfi.io/dl.php?key=/0Sol/testmap.tbx[/url]Once your map is finished and you are ready to publish it to the workshop [b]make sure to add this mod to the dependencies of your map[/b]. So that it will be prompted to the players to install it with your map.[h1]Great, but before I install it, can you showcase some features ?[/h1]Of course, here is the list of what you can do with the current version of Spawn Map-Objects Utility.[list]
+
+[h1][b]Spawn Map-Objects Utility - Enhance your maps[/b][/h1]
+
+[h1][b]What is this mod ?[/b][/h1]
+
+While I was working with the map editor, I got frustrated some items could not be placed using it. For instance, barricades and campfires. So we decided with a friend to solve this problem... Once done we decided to make this mod and make it as generic as possible ! This should allow any mapper to use our object-spawning system to make better maps and any modder to upgrade it with ease.
+
+[h1][b]I'm a player, what do I need to know or do ?[/b][/h1]
+
+Nothing. This mod should be a dependency mod for any map that uses the Spawn Map-Objects Utility. One you have this mod installed, it should work without needing you to do anything.
+
+[h1][b]I'm a mapper, what is this mod doing precisely and how does it works ?[/b][/h1]
+
+[h1]Tell me more about it ![/h1]
+
+This mod will allow you to place items  events within the map editor like campfire, tents, wall frames, zombies... Those placeholders will be converted into their working version inside the map once loaded. This means you will be able to place pick-up-able tents, light-able campfires, thumpables wooden and metal structures, break windows, spawn zombies at precise places and even more !
+
+[h1]Interesting... So how do I use it ?[/h1]
+
+The installation is very simple, once you have subscribed and download this mod, locate it's installation folder : 
+
+[b][i]\Steam_Installation_Folder\steamapps\workshop\content\108600\974718243\mods\SpawnMapObjectsUtil[/i][/b] 
+
+Once inside the mod folder, you should see a [b]Tiles[/b] folder. Open it, and then open the [b]2x[/b] folder. You should see all the [i]placeholders[/i] images you will need.
+
+[b]Copy all these .png files to the 2x folder of your Tilezed.[/b]
+
+Now, you should be able to use the placeholders via the tilset list. I usually place those on the [b]Furniture layer[/b] but it should work on other layers too.
+
+[img]http://i.imgur.com/qsfKsvt.png[/img]
+
+If you want to test the features, check out the building we are using for internal testing : [url=https://rbfi.io/dl.php?key=/0Sol/testmap.tbx]https://rbfi.io/dl.php?key=/0Sol/testmap.tbx[/url]
+
+Once your map is finished and you are ready to publish it to the workshop [b]make sure to add this mod to the dependencies of your map[/b]. So that it will be prompted to the players to install it with your map.
+
+[h1]Great, but before I install it, can you showcase some features ?[/h1]
+
+Of course, here is the list of what you can do with the current version of Spawn Map-Objects Utility.
+[list]
 [*]Place thumpable walls of all possible quality with adjusted durability (Logs, wood, metal).
 [*]Place fences adjusted durability too (Sandbags, wood, metal plates or bars).
 [*]Place thumpables and working-properly barricades on windows (1,2,3 or four planks, metal sheet, metal bars)
@@ -11,7 +49,25 @@
 [*]Break specific windows on the map (with them still barricadable and full of dangerous shards).
 [*]Break and remove glass from windows and keep it barricadeable
 [*]Place sheetropes on windows.
-[/list]We also plan to add more to this list with upcoming updates, things like traps, sound events and such.[h1]What are those red tiles on your placeholders images ?[/h1]As said earlier, we are planning to add more tiles to the placeholders. You can use the blue ones, but if you try to place a red one, it won&#39;t work. The red tiles are the not-implemented-yet features. But we kept it so that it will be easier to update once done.Please do not use the red placeholder tiles.[h1]I&#39;m a modder, you said I could expand your utility ?[/h1]Even more ! We made functions for you to easily add your own placeholders or remove the &quot;default placeholders&quot; shipped with the mod. Let me explain.[h1]Create your custom placeholder[/h1]Once you have created the png of your custom new placeholder, you will need to code the replacement function in lua. To do it, you can write your lua file using this template :<pre><code class="lang-lua">require &quot;WorldManager/SpawnFromPlaceholder&quot;;
+[/list]
+
+We also plan to add more to this list with upcoming updates, things like traps, sound events and such.
+
+[h1]What are those red tiles on your placeholders images ?[/h1]
+
+As said earlier, we are planning to add more tiles to the placeholders. You can use the blue ones, but if you try to place a red one, it won't work. The red tiles are the not-implemented-yet features. But we kept it so that it will be easier to update once done.
+
+Please do not use the red placeholder tiles.
+
+[h1][b]I'm a modder, you said I could expand your utility ?[/b][/h1]
+
+Even more ! We made functions for you to easily add your own placeholders or remove the default placeholders shipped with the mod. Let me explain.
+
+[h1]Create your custom placeholder[/h1]
+
+Once you have created the png of your custom new placeholder, you will need to code the replacement function in lua. To do it, you can write your lua file using this template :
+[code]
+require "WorldManager/SpawnFromPlaceholder";
 
 MyPlaceholder = {};
 MyPlaceholder.replace = function(square, tileObject)
@@ -23,32 +79,59 @@ MyPlaceholder.replace = function(square, tileObject)
 end
 
 -- register and identify the placeholder in the system
-SpawnFromPlaceholder.Add({ name = &quot;MyPlaceholder&quot;, indexModifier = -1 });
-</code></pre>
-Here are the explanations :First, you need to implement the method [code]MyPlaceholder.replace(square, tileObject)[/code] which will be called for each object found in each square loaded.
-This method need to return a Boolean ([code]true[/code] or [code]false[/code]) to indicate if the method has worked.
-If the method return [code]true[/code] the program will automatically delete the tile placeholder else it does nothing.[quote]Be careful of the optimisation of this method because it will be called a large number of times and may produce lag. To avoid bad performances, you should not log messages inside the console (do not forget to remove them after use if you do). Also, make sure tile you are currently checking matches your placeholder name unsing the [code]startString[/code] method before doing anything complex.[/quote]The second step is to register your placeholder in the system with the method [code]SpawnFromPlaceholder.Add(placeholderInfoObj)[/code].
-The parameter expect two important properties :[list]
-[*][code]name[/code] : the name of your object which contains at least the method [code]replace()[/code]
-[*][code]indexModifier[/code] : indicate the number of objects which will be added or removed in a same square
-[/list][h1]About [code]indexModifier[/code][/h1]This property is very important because we can add, remove or do nothing for a same placeholder in a same square.
-If the replacement of your placeholder isn&#39;t an [code]IsoObject[/code] (and inherited class), the [code]indexModifier[/code] must be equal to [code]-1[/code].[b]Example 1 :[/b] for the zombie spawn, we are replacing the placeholder with zombies which are not [code]IsoObject[/code] type.
-So, the [code]indexModifier[/code] is equal to [code]-1[/code] because we only remove the placeholder from the square.[b]Example 2 :[/b] for the campfire, we are replacing the placeholder with one other object which is an [code]IsoObject[/code] inherited class.
-So, the [code]indexModifier[/code] is equal to [code]0[/code] because the number of objects in the square doesn&#39;t change.[h1]Remove default placeholders[/h1]This mod allow you to remove unused shipped placeholders to save resources and gain performance.
-To remove the placeholders, you can use this snippet :<pre><code class="lang-lua">require &quot;WorldManager/SpawnFromPlaceholder&quot;;
+SpawnFromPlaceholder.Add({ name = "MyPlaceholder", indexModifier = -1 });
+[/code]
 
-SpawnFromPlaceholder.Remove({ &quot;WallsPlaceholder&quot;, &quot;ZombiePlaceholder&quot;, &quot;...&quot; });
-</code></pre>
-The method will remove the placeholders listed in the array when the event [code]OnGameStart[/code] is fired.[h1]Shipped placeholders list[/h1][list]
-[*][code]BarricadePlaceholder[/code]
-[*][code]CampingCompostPlaceholder[/code] (campfire, tent and compost)
-[*][code]CarpentryAndConstructedPlaceholder[/code] (sandbag, barrel, rain collector, lamp)
-[*][code]DroppedFoodItemsPlaceholder[/code]
-[*][code]DroppedTrashItemsPlaceholder[/code]
-[*][code]DroppedWeaponsItemsPlaceholder[/code]
-[*][code]GeneratorPlaceholder[/code]
-[*][code]TrapsPlaceholder[/code]
-[*][code]WallsPlaceholder[/code]
-[*][code]WindowStuffPlaceholder[/code] (smash &amp; clean window, sheet rope)
-[*][code]ZombiePlaceholder[/code]
+Here are the explanations :
+
+First, you need to implement the method [b][i]MyPlaceholder.replace(square, tileObject)[/i][/b] which will be called for each object found in each square loaded.
+This method need to return a Boolean ([b][i]true[/i][/b] or [b][i]false[/i][/b]) to indicate if the method has worked.
+If the method return [b][i]true[/i][/b] the program will automatically delete the tile placeholder else it does nothing.
+[quote]
+Be careful of the optimisation of this method because it will be called a large number of times and may produce lag. To avoid bad performances, you should not log messages inside the console (do not forget to remove them after use if you do). Also, make sure tile you are currently checking matches your placeholder name unsing the [b][i]startString[/i][/b] method before doing anything complex.
+[/quote]
+
+The second step is to register your placeholder in the system with the method [b][i]SpawnFromPlaceholder.Add(placeholderInfoObj)[/i][/b].
+The parameter expect two important properties :
+[list]
+[*][b][i]name[/i][/b] : the name of your object which contains at least the method [b][i]replace()[/i][/b]
+[*][b][i]indexModifier[/i][/b] : indicate the number of objects which will be added or removed in a same square
+[/list]
+
+[h1]About [b][i]indexModifier[/i][/b][/h1]
+
+This property is very important because we can add, remove or do nothing for a same placeholder in a same square.
+If the replacement of your placeholder isn't an [b][i]IsoObject[/i][/b] (and inherited class), the [b][i]indexModifier[/i][/b] must be equal to [b][i]-1[/i][/b].
+
+[b]Example 1 :[/b] for the zombie spawn, we are replacing the placeholder with zombies which are not [b][i]IsoObject[/i][/b] type.
+So, the [b][i]indexModifier[/i][/b] is equal to [b][i]-1[/i][/b] because we only remove the placeholder from the square.
+
+[b]Example 2 :[/b] for the campfire, we are replacing the placeholder with one other object which is an [b][i]IsoObject[/i][/b] inherited class.
+So, the [b][i]indexModifier[/i][/b] is equal to [b][i]0[/i][/b] because the number of objects in the square doesn't change.
+
+[h1]Remove default placeholders[/h1]
+
+This mod allow you to remove unused shipped placeholders to save resources and gain performance.
+To remove the placeholders, you can use this snippet :
+[code]
+require "WorldManager/SpawnFromPlaceholder";
+
+SpawnFromPlaceholder.Remove({ "WallsPlaceholder", "ZombiePlaceholder", "..." });
+[/code]
+
+The method will remove the placeholders listed in the array when the event [b][i]OnGameStart[/i][/b] is fired.
+
+[h1]Shipped placeholders list[/h1]
+[list]
+[*][b][i]BarricadePlaceholder[/i][/b]
+[*][b][i]CampingCompostPlaceholder[/i][/b] (campfire, tent and compost)
+[*][b][i]CarpentryAndConstructedPlaceholder[/i][/b] (sandbag, barrel, rain collector, lamp)
+[*][b][i]DroppedFoodItemsPlaceholder[/i][/b]
+[*][b][i]DroppedTrashItemsPlaceholder[/i][/b]
+[*][b][i]DroppedWeaponsItemsPlaceholder[/i][/b]
+[*][b][i]GeneratorPlaceholder[/i][/b]
+[*][b][i]TrapsPlaceholder[/i][/b]
+[*][b][i]WallsPlaceholder[/i][/b]
+[*][b][i]WindowStuffPlaceholder[/i][/b] (smash  clean window, sheet rope)
+[*][b][i]ZombiePlaceholder[/i][/b]
 [/list]

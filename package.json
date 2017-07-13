@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/JulienLaclaverie/PZ_SpawnObjectsUtil.wiki#readme",
   "dependencies": {
-    "md2bb": "0.0.5"
+    "md2bb": "git+https://github.com/SylvainMarty/md2bb.git"
   }
 }
