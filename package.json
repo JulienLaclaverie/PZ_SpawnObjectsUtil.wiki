@@ -1,0 +1,23 @@
+{
+  "name": "pz_spawnobjectsutil.wiki",
+  "version": "1.0.0",
+  "description": "Markdown to bb-code converter for our wiki",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "convert": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JulienLaclaverie/PZ_SpawnObjectsUtil.wiki.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JulienLaclaverie/PZ_SpawnObjectsUtil.wiki/issues"
+  },
+  "homepage": "https://github.com/JulienLaclaverie/PZ_SpawnObjectsUtil.wiki#readme",
+  "dependencies": {
+    "md2bb": "0.0.5"
+  }
+}
