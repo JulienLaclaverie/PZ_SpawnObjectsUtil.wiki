@@ -1,0 +1,57 @@
+# Spawn Map-Objects Utility - Enhance your maps
+
+## What is this mod ?
+
+While I was working with the map editor, I got frustrated some items could'nt be placed using it. For instance, baricades and campfires. So we decided with a friend to solve this problem... Once done we decided to make this mod and make it as generic as possible ! This should allow any mapper to use our object-spawning system to make better maps and any modder to upgrade it with ease.
+
+## I'm a player, what do I need to know or do ?
+
+Nothing. This mod should be a dependency mod for any map that uses the Spawn Map-Objects Utility. One you have this mod installed, it should work without needing you to do anything.
+
+## I'm a mapper, what is this mod doing precisely and how does it works ? 
+
+### Tell me more about it
+
+This mod will allow you to place items & events within the map editor like campfire, tents, wallframes, zombies... Those placeholders will be converted into their working version inside the map once loaded. This means you will be able to place pick-up-able tents, light-able campfires, thumpables wooden and metal structures, break windows, spawn zombies at precise places and even more !
+
+### Interesting... So how do I use it ?
+
+The installation is very simple, once you have subscribed and download this mod, locate it's installation folder : 
+`\Steam_Installation_Folder\steamapps\workshop\content\108600\498343035\mods\SpawnMapObjectsUtil` 
+
+Once inside the mod folder, you should see a **Tiles** folder. Open it, and then open the **2x** folder. You should see all the *placeholders* images you will need.
+
+**Copy all these .png files to the 2x folder of your Tilezed.**
+
+Now, you should be able to use the placeholders via the tilset list. I usually place those on the **Furniture layer** but it should work on other layers too.
+
+Once your map is finished and you are ready to publish it to the workshop **make sure to add this mod to the dependencies of your mod**. So that it will be prompted to the players to install it with your map.
+
+### Great, but before I install it, can you showcase some features ?
+
+Of course, here is the list of what you can do with the current version of Spawn Map-Objects Utility.
+
+* Place thumpable walls of all possible quality with ajusted durability (Logs, wood, metal).
+* Place fences ajusted durability too (Sandbags, wood, metal plates or bars).
+* Place thumpables and working-properly baricades on windows (1,2,3 or four planks, metal sheet, metal bars)
+* Place upgradable by player walls frames.
+* Place weapons, literature, trash and food items on the floor.
+* Place properly-interactable camping materials (tents, campfires and compost)
+* Zombies-swpaner at specific places (Horde inside a tower away from the city or a lone zombie in a specific room...)
+* Add water collecting barrels already full of water
+* Place fishing-nets on the coast or generators in a specific location
+
+
+
+
+[...]
+
+
+
+
+
+## I'm a modder, you said I could expand your utility ? 
+
+Even more ! We made functions for you to easilly add your own placeholders or remove the "default placeholders" shipped with the mod. Let me explain.
+
+### Create your custom placeholder
