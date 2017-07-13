@@ -55,3 +55,72 @@ Of course, here is the list of what you can do with the current version of Spawn
 Even more ! We made functions for you to easilly add your own placeholders or remove the "default placeholders" shipped with the mod. Let me explain.
 
 ### Create your custom placeholder
+
+To create your own placeholder, you can use this snippet :
+
+```lua
+require "WorldManager/SpawnFromPlaceholder";
+
+MyPlaceholder = {};
+MyPlaceholder.replace = function(square, tileObject)
+    -- Your code goes here
+    
+    -- indicate that the method has worked properly
+    -- and the placeholder tile can be removed
+    return true; 
+end
+
+-- register and identify the placeholder in the system
+SpawnFromPlaceholder.Add({ name = "MyPlaceholder", indexModifier = -1 });
+```
+
+Here are the explanations :
+
+First, you need to implement the method `MyPlaceholder.replace(square, tileObject)` which will be called for each object found in each square loaded.
+This method need to return a Boolean (`true` or `false`) to indicate if the method has worked.
+If the method return `true` the program will automatically delete the tile placeholder else it does nothing.
+
+> Be careful of the optimisation of this method because it will be called a large number of times and may produce lag.
+
+The second step is to register your placeholder in the system with the method `SpawnFromPlaceholder.Add(placeholderInfoObj)`.
+The parameter expect two important properties :
+* `name` : the name of your object which contains at least the method `replace()`
+* `indexModifier` : indicate the number of objects which will be added or removed in a same square
+
+#### About `indexModifier`
+This property is very important because we can add, remove or do nothing for a same placeholder in a same square.
+If the replacement of your placeholder isn't an `IsoObject` (and inherited class), the `indexModifier` must be equal to `-1`.
+
+
+**Example 1 :** for the zombie spawn, we are replacing the placeholder by zombies which are not `IsoObject` type.
+So, the `indexModifier` is equal to `-1` because we only remove the placeholder from the square.
+
+**Example 2 :** for the campfire, we are replacing the placeholder by an other object which is an `IsoObject` inherited class.
+So, the `indexModifier` is equal to `0` because the number of objects in the square doesn't change.
+
+
+### Remove default placeholders
+
+This mod allow you to remove unused shipped placeholders to save resources and gain performance.
+To remove the placeholders, you can use this snippet :
+```lua
+require "WorldManager/SpawnFromPlaceholder";
+
+SpawnFromPlaceholder.Remove({ "WallsPlaceholder", "ZombiePlaceholder", "..." });
+```
+
+The method will remove the placeholders listed in the array when the event `OnGameStart` is fired.
+
+#### Shipped placeholders list
+
+* `BarricadePlaceholder`
+* `CampingCompostPlaceholder` (campfire, tent and compost)
+* `CarpentryAndConstructedPlaceholder` (sandbag, barrel, rain collector, lamp)
+* `DroppedFoodItemsPlaceholder`
+* `DroppedTrashItemsPlaceholder`
+* `DroppedWeaponsItemsPlaceholder`
+* `GeneratorPlaceholder`
+* `TrapsPlaceholder`
+* `WallsPlaceholder`
+* `WindowStuffPlaceholder` (smash & clean window, sheet rope)
+* `ZombiePlaceholder`
