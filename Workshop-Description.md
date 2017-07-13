@@ -30,7 +30,7 @@ Now, you should be able to use the placeholders via the tilset list. I usually p
 
 If you want to test the features, check out the building we are using for internal testing : [https://rbfi.io/dl.php?key=/0Sol/testmap.tbx](https://rbfi.io/dl.php?key=/0Sol/testmap.tbx)
 
-Once your map is finished and you are ready to publish it to the workshop **make sure to add this mod to the dependencies of your mod**. So that it will be prompted to the players to install it with your map.
+Once your map is finished and you are ready to publish it to the workshop **make sure to add this mod to the dependencies of your map**. So that it will be prompted to the players to install it with your map.
 
 ### Great, but before I install it, can you showcase some features ?
 
