@@ -39,16 +39,18 @@ Of course, here is the list of what you can do with the current version of Spawn
 * Place properly-interactable camping materials (tents, campfires and compost)
 * Zombies-swpaner at specific places (Horde inside a tower away from the city or a lone zombie in a specific room...)
 * Add water collecting barrels already full of water
-* Place fishing-nets on the coast or generators in a specific location
+* Place fishing-nets on your lake or generators in a specific room
+* Break specific windows on the map (with them still baricadable and full of dangerous shards).
+* Break and remove glass from windows and keep it baricadeable
+* Place sheetropes on windows.
 
+We also plan to add more to this list on upcomming updates, things like traps, sound events and such.
 
+### What are those red tiles on your placeholders images ?
 
+As said earlier, we are planning to add more tiles to the placeholders. You can use the blue ones, but if you try to place a red one, it won't work. The red tiles are the not-implemented-yet features. But we kept it so that it will be easier to update once done.
 
-[...]
-
-
-
-
+Please dont use the red placeholder tiles.
 
 ## I'm a modder, you said I could expand your utility ? 
 
