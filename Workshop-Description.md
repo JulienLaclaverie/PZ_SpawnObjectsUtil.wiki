@@ -18,7 +18,7 @@ This mod will allow you to place items & events within the map editor like campf
 
 The installation is very simple, once you have subscribed and download this mod, locate it's installation folder : 
 
-`\Steam_Installation_Folder\steamapps\workshop\content\108600\MOD_ID\mods\SpawnMapObjectsUtil` 
+`\Steam_Installation_Folder\steamapps\workshop\content\108600\974718243\mods\SpawnMapObjectsUtil` 
 
 Once inside the mod folder, you should see a **Tiles** folder. Open it, and then open the **2x** folder. You should see all the *placeholders* images you will need.
 
