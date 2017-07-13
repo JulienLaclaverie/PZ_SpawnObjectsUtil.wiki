@@ -1,4 +1,6 @@
-# Spawn Map-Objects Utility - Enhance your maps
+# Spawn Map-Objects Utility - Enhance maps
+
+![](http://i.imgur.com/ifi3hhK.png)
 
 ## What is this mod ?
 
