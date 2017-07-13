@@ -81,7 +81,7 @@ MyPlaceholder.replace = function(square, tileObject)
 end
 
 -- register and identify the placeholder in the system
-SpawnFromPlaceholder.Add({ name = "MyPlaceholder", indexModifier = -1 });
+SpawnFromPlaceholder.Add({ name = "MyPlaceholder" });
 [/code]
 
 Here are the explanations :
@@ -94,22 +94,10 @@ Be careful of the optimisation of this method because it will be called a large 
 [/quote]
 
 The second step is to register your placeholder in the system with the method [b][i]SpawnFromPlaceholder.Add(placeholderInfoObj)[/i][/b].
-The parameter expect two important properties :
+The parameter expect one important property :
 [list]
 [*][b][i]name[/i][/b] : the name of your object which contains at least the method [b][i]replace()[/i][/b]
-[*][b][i]indexModifier[/i][/b] : indicate the number of objects which will be added or removed in a same square
 [/list]
-
-[h1]About [b][i]indexModifier[/i][/b][/h1]
-
-This property is very important because we can add, remove or do nothing for a same placeholder in a same square.
-If the replacement of your placeholder isn't an [b][i]IsoObject[/i][/b] (and inherited class), the [b][i]indexModifier[/i][/b] must be equal to [b][i]-1[/i][/b].
-
-[b]Example 1 :[/b] for the zombie spawn, we are replacing the placeholder with zombies which are not [b][i]IsoObject[/i][/b] type.
-So, the [b][i]indexModifier[/i][/b] is equal to [b][i]-1[/i][/b] because we only remove the placeholder from the square.
-
-[b]Example 2 :[/b] for the campfire, we are replacing the placeholder with one other object which is an [b][i]IsoObject[/i][/b] inherited class.
-So, the [b][i]indexModifier[/i][/b] is equal to [b][i]0[/i][/b] because the number of objects in the square doesn't change.
 
 [h1]Remove default placeholders[/h1]
 

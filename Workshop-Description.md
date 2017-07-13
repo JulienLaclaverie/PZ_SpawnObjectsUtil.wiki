@@ -80,7 +80,7 @@ MyPlaceholder.replace = function(square, tileObject)
 end
 
 -- register and identify the placeholder in the system
-SpawnFromPlaceholder.Add({ name = "MyPlaceholder", indexModifier = -1 });
+SpawnFromPlaceholder.Add({ name = "MyPlaceholder" });
 ```
 
 Here are the explanations :
@@ -92,20 +92,8 @@ If the method return `true` the program will automatically delete the tile place
 > Be careful of the optimisation of this method because it will be called a large number of times and may produce lag. To avoid bad performances, you should not log messages inside the console (do not forget to remove them after use if you do). Also, make sure tile you are currently checking matches your placeholder name unsing the `startString` method before doing anything complex.
 
 The second step is to register your placeholder in the system with the method `SpawnFromPlaceholder.Add(placeholderInfoObj)`.
-The parameter expect two important properties :
+The parameter expect one important property :
 * `name` : the name of your object which contains at least the method `replace()`
-* `indexModifier` : indicate the number of objects which will be added or removed in a same square
-
-#### About `indexModifier`
-This property is very important because we can add, remove or do nothing for a same placeholder in a same square.
-If the replacement of your placeholder isn't an `IsoObject` (and inherited class), the `indexModifier` must be equal to `-1`.
-
-
-**Example 1 :** for the zombie spawn, we are replacing the placeholder with zombies which are not `IsoObject` type.
-So, the `indexModifier` is equal to `-1` because we only remove the placeholder from the square.
-
-**Example 2 :** for the campfire, we are replacing the placeholder with one other object which is an `IsoObject` inherited class.
-So, the `indexModifier` is equal to `0` because the number of objects in the square doesn't change.
 
 
 ### Remove default placeholders
