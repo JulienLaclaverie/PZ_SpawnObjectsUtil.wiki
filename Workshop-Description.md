@@ -63,7 +63,7 @@ Even more ! We made functions for you to easily add your own placeholders or rem
 
 ### Create your custom placeholder
 
-To create your own placeholder, you can use this snippet :
+Once you have created the png of your custom new placeholder, you will need to code the replacement function in lua. To do it, you can write your lua file using this template :
 
 ```lua
 require "WorldManager/SpawnFromPlaceholder";
@@ -99,10 +99,10 @@ This property is very important because we can add, remove or do nothing for a s
 If the replacement of your placeholder isn't an `IsoObject` (and inherited class), the `indexModifier` must be equal to `-1`.
 
 
-**Example 1 :** for the zombie spawn, we are replacing the placeholder by zombies which are not `IsoObject` type.
+**Example 1 :** for the zombie spawn, we are replacing the placeholder with zombies which are not `IsoObject` type.
 So, the `indexModifier` is equal to `-1` because we only remove the placeholder from the square.
 
-**Example 2 :** for the campfire, we are replacing the placeholder by an other object which is an `IsoObject` inherited class.
+**Example 2 :** for the campfire, we are replacing the placeholder with one other object which is an `IsoObject` inherited class.
 So, the `indexModifier` is equal to `0` because the number of objects in the square doesn't change.
 
 
