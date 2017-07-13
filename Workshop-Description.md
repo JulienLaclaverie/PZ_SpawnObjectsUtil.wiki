@@ -10,13 +10,14 @@ Nothing. This mod should be a dependency mod for any map that uses the Spawn Map
 
 ## I'm a mapper, what is this mod doing precisely and how does it works ? 
 
-### Tell me more about it
+### Tell me more about it !
 
 This mod will allow you to place items & events within the map editor like campfire, tents, wallframes, zombies... Those placeholders will be converted into their working version inside the map once loaded. This means you will be able to place pick-up-able tents, light-able campfires, thumpables wooden and metal structures, break windows, spawn zombies at precise places and even more !
 
 ### Interesting... So how do I use it ?
 
 The installation is very simple, once you have subscribed and download this mod, locate it's installation folder : 
+
 `\Steam_Installation_Folder\steamapps\workshop\content\108600\MOD_ID\mods\SpawnMapObjectsUtil` 
 
 Once inside the mod folder, you should see a **Tiles** folder. Open it, and then open the **2x** folder. You should see all the *placeholders* images you will need.
